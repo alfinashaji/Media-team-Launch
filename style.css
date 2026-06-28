@@ -1,0 +1,120 @@
+:root {
+  --gold: #d4af37;
+  --bg-dark: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-dark);
+  font-family: "Montserrat", sans-serif;
+  overflow: hidden;
+  color: #000000;
+}
+/*  */
+
+.divider {
+  width: 70px;
+  height: 1px;
+  background: var(--gold);
+  margin: 30px auto;
+}
+
+/* ================= Video ================= */
+
+.video-section {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.video-section video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* ================= Team Section ================= */
+.team-section {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: #050505;
+  overflow: hidden;
+}
+
+/* ================= Slides & Swiper ================= */
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 80px;
+}
+
+.swiper-slide {
+  /* Control slide sizing directly here */
+  width: 380px;
+  height: 580px;
+  border-radius: 22px;
+  overflow: visible; /* Allows image frame shadow to display safely */
+  transition:
+    transform 0.4s,
+    filter 0.4s,
+    opacity 0.4s;
+  filter: blur(4px);
+  opacity: 0.4;
+}
+
+.swiper-slide-active {
+  filter: blur(0px);
+  opacity: 1;
+}
+
+/* ================= Image Frame ================= */
+.image-frame {
+  width: 100%; /* Dynamically scales inside .swiper-slide matching width */
+  height: 100%; /* Dynamically scales inside .swiper-slide matching height */
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65);
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.swiper-pagination-bullet {
+  background: #fff;
+}
+
+.swiper-pagination-bullet-active {
+  background: #d4af37;
+}
+
+/* ================= Responsive Adjustments ================= */
+@media (max-width: 900px) {
+  .swiper-slide {
+    width: 310px;
+    height: 470px;
+  }
+}
+
+@media (max-width: 600px) {
+  .swiper-slide {
+    width: 250px;
+    height: 380px;
+  }
+}
